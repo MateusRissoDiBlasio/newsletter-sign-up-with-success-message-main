@@ -36,7 +36,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
+- Solution URL: [https://www.frontendmentor.io/solutions/newsletter-sign-up-with-success-message-XVQLd_iXwb](https://www.frontendmentor.io/solutions/newsletter-sign-up-with-success-message-XVQLd_iXwb)
 - Live Site URL: [https://mateusrissodiblasio.github.io/newsletter-sign-up-with-success-message-main](https://mateusrissodiblasio.github.io/newsletter-sign-up-with-success-message-main)
 
 ## My process
@@ -51,9 +51,11 @@ Users should be able to:
 
 ### What I learned
 
+Started using figma files for design sizing. Form filling, error message and submitted with success message.
 
 ### Continued development
 
+Screensizing layouts adjustments, practicing to achieve expected results.
 
 ## Author
 
