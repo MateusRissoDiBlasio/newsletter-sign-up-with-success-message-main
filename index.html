@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="./styles.css">
+  <title>Frontend Mentor | Newsletter sign-up form with success message</title>
+
+</head>
+<body>
+
+  <main id="container">
+    <div id="imgContainer">
+      <img id="sign-upMobile" src="./assets/images/illustration-sign-up-mobile.svg" alt="sign-upMobile">
+      <img id="sign-upDesktop" src="./assets/images/illustration-sign-up-desktop.svg" alt="sign-upDesktop">
+      <img id="sign-upTablet" src="./assets/images/illustration-sign-up-tablet.svg" alt="sign-upTablet">
+    </div>
+    <section id="formContainer">
+      
+      <h1>Stay updated!</h1>
+      
+      <p>Join 60,000+ product managers receiving monthly updates on:</p>
+      <div id="list">
+        <div class="listItem">
+          <img src="./assets/images/icon-list.svg" alt="checkmark"></img>
+          <p>Product discovery and building what matters</p>
+        </div>
+        <div class="listItem">
+          <img src="./assets/images/icon-list.svg" alt="checkmark"></img>
+          <p>Measuring to ensure updates are a success</p>
+        </div>
+        <div class="listItem">
+          <img src="./assets/images/icon-list.svg" alt="checkmark"></img>
+          <p>And much more!</p>
+        </div>
+      </div>
+      <form>
+        <label for="emailInput">Email address <span id="errorMsg">Valid email required</span></label>
+        <input id="emailInput" type="text" placeholder="email@company.com">
+        <button id="submitBtn" type="submit">Subscribe to monthly newsletter</button>
+      </form>
+    </section>
+
+    <section id="successSubmit">
+      <div id="validationMsg">
+        <img src="./assets/images/icon-success.svg" alt="checkmark"></img>
+        <h1>Thanks for subscribing!</h1>
+
+        <p>A confirmation email has been sent to <span id="emailOutput"></span>. 
+        Please open it and click the button inside to confirm your subscription.</p>
+      </div>
+      <button id="returnBtn">Dismiss message</button>
+    </section>
+    
+  </main>
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Mateus Risso Di Blasio</a>.
+  </footer>
+  <script src="./index.js"></script>
+</body>
+</html>
